@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.venv
+env/
+venv/
+
+# Generated reports
+*_report.html
+*_report_*.html
+audience_report.html
+analysis_tmp.html
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Test data (JSON files with real user data)
+user-*-messages.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
